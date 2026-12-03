@@ -33,6 +33,8 @@ jobs:
           path: .overpressure
       - name: Private data, in every commit
         run: python3 .overpressure/scripts/check-private.py --repo . --history
+      - name: AGENTS.md, with CLAUDE.md a link to it (overpressure's check-docs)
+        run: python3 .overpressure/scripts/check-docs.py --repo . --agents
 
   renderings:
     runs-on: ubuntu-latest
