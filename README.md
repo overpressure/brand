@@ -25,7 +25,7 @@ Reddit, the installer's window). The drawings are the source; every PNG is rende
 | [mockups/](mockups/) | [mockups.html](mockups/mockups.html) (the logo in use, light and dark), previews of the Matrix icons and the Reddit banner's crops | Looking at the artwork in place before uploading it |
 
 A new headset gets two files here before its room and repository are set up
-([adding a headset](https://github.com/overpressure/overpressure/blob/main/docs/adding-a-headset.md#the-organizations-part)):
+([adding a headset](https://github.com/overpressure/overpressure/blob/main/docs/develop/adding-a-headset.md#the-organizations-part)):
 its room's icon `matrix/<codename>.svg`, the headset seen from the front as it really looks (its shape, cameras
 and straps), in the visor's blue on the dark tile and without the maker's branding; and its repository's social
 card `github/social/<codename>.png`, its name, description and topics an entry in
